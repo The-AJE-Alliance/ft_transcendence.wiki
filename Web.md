@@ -16,3 +16,6 @@ Pour une raison mystique, Django fait les choses un peu différement dans la nom
 - Controller = View, on parle ici de la logique, des requêtes web et de comment on agit et traite les données
 
 Basiquement, view est un faux-ami dans Django.
+
+## Django REST
+On utilise ça, avec Jquery/ajax
