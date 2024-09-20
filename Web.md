@@ -20,4 +20,7 @@ Pour une raison mystique, Django fait les choses un peu différement dans la nom
 Basiquement, view est un faux-ami dans Django.
 
 ## Django REST
-On utilise ça, avec Jquery/ajax
+On utilise ça, avec fetch de javascript ?
+
+# Javascript
+[Tutorial](https://javascript.info/)
