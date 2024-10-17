@@ -11,6 +11,7 @@
 - Live chat (Major)
 4. Cyberscurity
 - JWT token and 2FA (Major)
+- ModSecurity and Vault (Major)
 5. Devops
 - ELKA (Major)
 - Miscroservices (Major)
